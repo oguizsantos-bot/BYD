@@ -1,0 +1,6 @@
+{
+  "name": "BYD Pátio",
+  "description": "Gestão ágil de pátio, serviços e lavagem para veículos BYD com Kanban, 4 vagas, chat e gamificação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
